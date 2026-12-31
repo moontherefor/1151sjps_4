@@ -1,0 +1,74 @@
+[gd_scene format=4 uid="uid://cugtd370mi5tr"]
+
+[ext_resource type="Texture2D" uid="uid://bbyiacwacibhi" path="res://資源/許宸維/右彎2.png" id="1_efhpk"]
+[ext_resource type="Texture2D" uid="uid://b3xsk5rg6mfxq" path="res://資源/許宸維/右彎.png" id="2_of4lu"]
+[ext_resource type="Texture2D" uid="uid://cuhpccvc1bm34" path="res://資源/許宸維/左彎2.png" id="3_r5wnl"]
+[ext_resource type="Texture2D" uid="uid://ci8sbcfrdu2ks" path="res://資源/許宸維/左彎.png" id="4_pvna7"]
+[ext_resource type="Texture2D" uid="uid://dct3i8vns44t0" path="res://資源/許宸維/橫路.png" id="5_ovfq7"]
+[ext_resource type="Texture2D" uid="uid://ckch2pk4esb3b" path="res://資源/許宸維/池塘.png" id="6_h4pjx"]
+[ext_resource type="Texture2D" uid="uid://bi6kex58guwwp" path="res://資源/許宸維/直路.png" id="7_il3jd"]
+[ext_resource type="Texture2D" uid="uid://dp5aexijmgkmc" path="res://資源/許宸維/終點.png" id="8_qs4vx"]
+[ext_resource type="Texture2D" uid="uid://bjycjhx3npke8" path="res://資源/許宸維/起始點.png" id="9_fik0k"]
+[ext_resource type="Script" uid="uid://dnd5tn60uclpp" path="res://地圖.gd" id="10_of4lu"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_t8eme"]
+texture = ExtResource("1_efhpk")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_s6vqv"]
+texture = ExtResource("2_of4lu")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_m1sw1"]
+texture = ExtResource("3_r5wnl")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_b8sm1"]
+texture = ExtResource("4_pvna7")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_a4tu3"]
+texture = ExtResource("5_ovfq7")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qbvpc"]
+texture = ExtResource("6_h4pjx")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tl0e8"]
+texture = ExtResource("7_il3jd")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_w75an"]
+texture = ExtResource("8_qs4vx")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tm2vk"]
+texture = ExtResource("9_fik0k")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_13qdw"]
+tile_size = Vector2i(64, 64)
+sources/0 = SubResource("TileSetAtlasSource_t8eme")
+sources/1 = SubResource("TileSetAtlasSource_s6vqv")
+sources/2 = SubResource("TileSetAtlasSource_m1sw1")
+sources/3 = SubResource("TileSetAtlasSource_b8sm1")
+sources/4 = SubResource("TileSetAtlasSource_a4tu3")
+sources/5 = SubResource("TileSetAtlasSource_qbvpc")
+sources/6 = SubResource("TileSetAtlasSource_tl0e8")
+sources/7 = SubResource("TileSetAtlasSource_w75an")
+sources/8 = SubResource("TileSetAtlasSource_tm2vk")
+
+[node name="TileMapLayer" type="TileMapLayer" unique_id=1745093613]
+tile_map_data = PackedByteArray("AAACAAIACAAAAAAAAAACAAMABgAAAAAAAAACAAQABgAAAAAAAAACAAUAAAAAAAAAAAADAAUAAgAAAAAAAAADAAQAAQAAAAAAAAAEAAQAAgAAAAAAAAAEAAMAAQAAAAAAAAAFAAMABAAAAAAAAAAGAAMAAwAAAAAAAAAGAAQABgAAAAAAAAAGAAUABgAAAAAAAAAGAAYABgAAAAAAAAAGAAcAAAAAAAAAAAAHAAcAAgAAAAAAAAAHAAYAAQAAAAAAAAAIAAYABAAAAAAAAAAJAAYABAAAAAAAAAAKAAYAAgAAAAAAAAAKAAUAAQAAAAAAAAALAAUABwAAAAAAAAAEAAUABQAAAAAAAAAFAAUABQAAAAAAAAAFAAYABQAAAAAAAAAEAAYABQAAAAAAAAADAAYABQAAAAAAAAACAAYABQAAAAAAAAADAAMABQAAAAAAAAABAAIABQAAAAAAAAABAAMABQAAAAAAAAABAAQABQAAAAAAAAABAAUABQAAAAAAAAABAAYABQAAAAAAAAAFAAcABQAAAAAAAAAFAAgABQAAAAAAAAAGAAgABQAAAAAAAAAHAAgABQAAAAAAAAAIAAgABQAAAAAAAAAIAAcABQAAAAAAAAAJAAcABQAAAAAAAAAKAAcABQAAAAAAAAALAAYABQAAAAAAAAALAAcABQAAAAAAAAAMAAYABQAAAAAAAAAMAAUABQAAAAAAAAAMAAQABQAAAAAAAAALAAQABQAAAAAAAAAKAAQABQAAAAAAAAAJAAUABQAAAAAAAAAJAAMABQAAAAAAAAAIAAQABQAAAAAAAAAJAAQABQAAAAAAAAAIAAUABQAAAAAAAAAHAAUABQAAAAAAAAAHAAQABQAAAAAAAAAHAAMABQAAAAAAAAAIAAMABQAAAAAAAAAIAAIABQAAAAAAAAAHAAIABQAAAAAAAAAGAAIABQAAAAAAAAAFAAIABQAAAAAAAAAEAAIABQAAAAAAAAADAAIABQAAAAAAAAABAAEABQAAAAAAAAACAAEABQAAAAAAAAADAAEABQAAAAAAAAAMAAcABQAAAAAAAAAEAAEABQAAAAAAAAAFAAEABQAAAAAAAAAGAAEABQAAAAAAAAAHAAEABQAAAAAAAAAIAAEABQAAAAAAAAAJAAEABQAAAAAAAAAKAAEABQAAAAAAAAALAAEABQAAAAAAAAAMAAEABQAAAAAAAAAMAAIABQAAAAAAAAAMAAMABQAAAAAAAAACAAcABQAAAAAAAAABAAcABQAAAAAAAAABAAgABQAAAAAAAAACAAgABQAAAAAAAAADAAgABQAAAAAAAAAEAAgABQAAAAAAAAAJAAgABQAAAAAAAAAKAAgABQAAAAAAAAALAAgABQAAAAAAAAAMAAgABQAAAAAAAAADAAcABQAAAAAAAAAEAAcABQAAAAAAAAAJAAIABQAAAAAAAAAKAAIABQAAAAAAAAALAAIABQAAAAAAAAALAAMABQAAAAAAAAAKAAMABQAAAAAAAAAFAAQABQAAAAAAAAA=")
+tile_set = SubResource("TileSet_13qdw")
+script = ExtResource("10_of4lu")
