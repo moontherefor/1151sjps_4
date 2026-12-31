@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://b8t4ou4kf8hk"]
+
+[ext_resource type="Texture2D" uid="uid://8p5wc7c1p3r4" path="res://資源/林采諾/鬼.png" id="1_gljsc"]
+[ext_resource type="Script" uid="uid://4nbmaccxjpea" path="res://鬼.gd" id="1_mp1im"]
+[ext_resource type="PackedScene" uid="uid://djw3nocbq24q5" path="res://鬼黑色物體.tscn" id="3_1fuap"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_3fcyl"]
+radius = 149.63
+
+[node name="Area2D" type="Area2D" unique_id=1296241724]
+script = ExtResource("1_mp1im")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1867935010]
+position = Vector2(0, 39)
+shape = SubResource("CircleShape2D_3fcyl")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2132973969]
+scale = Vector2(5.609375, 5.609375)
+texture = ExtResource("1_gljsc")
+
+[node name="黑色物體" parent="." unique_id=1378866433 instance=ExtResource("3_1fuap")]
+visible = false

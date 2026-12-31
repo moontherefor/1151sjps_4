@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://djw3nocbq24q5"]
+
+[ext_resource type="Texture2D" uid="uid://ccitidqpkg50k" path="res://資源/林采諾/鬼黑色物體.png" id="1_h1etw"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_3fcyl"]
+radius = 44.0
+
+[node name="Area2D" type="Area2D" unique_id=1378866433]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=585052282]
+scale = Vector2(3.994, 3.994)
+texture = ExtResource("1_h1etw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2025708629]
+position = Vector2(-11, 22)
+shape = SubResource("CircleShape2D_3fcyl")

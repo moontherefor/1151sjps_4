@@ -1,6 +1,9 @@
 [gd_scene format=3 uid="uid://csmjmeyykwash"]
 
 [ext_resource type="Script" uid="uid://buvkkeft2o80d" path="res://主系統.gd" id="1_gw8vr"]
+[ext_resource type="PackedScene" uid="uid://b8t4ou4kf8hk" path="res://鬼.tscn" id="2_wtvam"]
 
 [node name="主系統" type="Node2D" unique_id=1430806532]
 script = ExtResource("1_gw8vr")
+
+[node name="Area2D" parent="." unique_id=1296241724 instance=ExtResource("2_wtvam")]
