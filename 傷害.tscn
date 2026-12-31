@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bikqn1ecvogfk"]
+
+[ext_resource type="Script" uid="uid://jub8jv0s81xq" path="res://傷害.gd" id="1_7g0n1"]
+
+[node name="Node2D" type="Node2D" unique_id=349029058]
+script = ExtResource("1_7g0n1")
